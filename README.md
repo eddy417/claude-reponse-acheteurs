@@ -6,7 +6,7 @@ Toutes les heures, Claude lit les **demandes d'acheteurs** arrivées de SeLoger,
 - 📅 **2 créneaux de visite** libres dans votre agenda (si vous le voulez) ;
 - 🤝 le contact de **votre courtier** (si vous le voulez) ;
 - 🖼️ le lien vers **les photos** ou l'annonce ;
-- 📋 chaque acheteur ajouté à votre fichier **« Mes acheteurs »** dans Google Drive ;
+- 📋 chaque acheteur ajouté à votre fichier **« Mon fichier immobilier »** (onglet Acheteurs) dans Google Drive ;
 - 🔔 un mail pour vous quand une demande doit être traitée **sur le portail** (Leboncoin, par exemple, ne donne pas l'adresse mail de l'acheteur).
 
 Au début, les réponses sont mises **en brouillon** : vous les relisez et vous cliquez sur Envoyer. Quand vous êtes rassuré, Claude peut les envoyer tout seul.

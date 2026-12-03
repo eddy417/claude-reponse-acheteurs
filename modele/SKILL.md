@@ -25,7 +25,7 @@ Ignore les newsletters, alertes de prix, factures et statistiques des portails :
 
 Pour chaque demande, relève : le prénom et le nom, le téléphone, le mail, le portail, le bien (référence, titre ou adresse), le message de l'acheteur.
 
-**Déjà traitée ?** Passe une demande si, dans Gmail, il existe déjà un mail envoyé ou un brouillon de {{PRENOM}} adressé à cet acheteur depuis la date de la demande, ou si l'acheteur est déjà dans le fichier « Mes acheteurs » avec la même date et le même bien.
+**Déjà traitée ?** Passe une demande si, dans Gmail, il existe déjà un mail envoyé ou un brouillon de {{PRENOM}} adressé à cet acheteur depuis la date de la demande, ou si l'acheteur est déjà dans l'onglet `Acheteurs` avec la même date et le même bien.
 
 ## 2. Préparer la réponse
 
@@ -82,9 +82,11 @@ Mode choisi : **{{MODE}}**.
 ## 4. Remplir le fichier des acheteurs
 
 <!-- SI_FICHIER -->
-Ajoute une ligne par nouvelle demande dans la feuille « Mes acheteurs » : {{LIEN_FICHIER}}
+Ajoute une ligne par nouvelle demande dans l'onglet `Acheteurs` du Google Sheet « Mon fichier immobilier » : {{LIEN_FICHIER}}
 
-`Date | Prénom et nom | Téléphone | Mail | Portail | Bien | Budget | Financement | Message de l'acheteur | Réponse`
+`Date | Prénom et nom | Téléphone | Mail | Portail | Bien | Budget | Financement | Critères | Message | Réponse`
+
+Dans « Critères », note ce que l'acheteur cherche s'il le dit (type, surface, quartier) : l'outil Baisse de prix s'en sert.
 
 Dans « Réponse », écris : `brouillon`, `envoyée` ou `à faire sur le portail`. Si tu ne peux pas écrire dans la feuille, mets ces lignes dans le mail de l'étape 5.
 <!-- FIN_SI -->
@@ -108,7 +110,7 @@ S'il n'y a rien de nouveau, n'envoie rien.
 
 - Tu lis les mails des portails, tu écris seulement aux acheteurs qui ont fait une demande, et à {{PRENOM}}. Tu n'archives rien, tu ne supprimes rien.
 - Tu n'inventes rien : si une info manque, laisse le champ vide.
-- Les données des acheteurs vont seulement dans le fichier « Mes acheteurs ».
+- Les données des acheteurs vont seulement dans l'onglet `Acheteurs` de « Mon fichier immobilier ».
 - Si un connecteur ne marche pas, envoie à {{EMAIL}} un mail court qui dit ce qui bloque (« ⚠️ Gmail déconnecté : reconnecte-le dans Claude »).
 
 ## Modifier ce skill

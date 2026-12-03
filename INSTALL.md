@@ -7,7 +7,7 @@ L'utilisateur est un conseiller immobilier, souvent débutant avec l'informatiqu
 À la fin, il aura :
 1. un skill personnel `reponse-acheteurs`, enregistré dans son Claude ;
 2. une tâche planifiée qui, toutes les heures, prépare (ou envoie) une réponse à chaque nouvelle demande d'acheteur venue des portails ;
-3. un fichier « Mes acheteurs » dans son Google Drive, rempli au fil des demandes ;
+3. l’onglet « Acheteurs » de son Google Sheet « Mon fichier immobilier », rempli au fil des demandes ;
 4. un premier passage fait tout de suite, pour tester.
 
 Les fichiers à lire dans ce dépôt (adresse brute) :
@@ -29,7 +29,7 @@ Dis-lui en une phrase ce qui va se passer : « Je vais vous poser une douzaine d
 
 Vérifie ensuite que tu as accès à :
 - **Gmail** (lire les mails, créer des brouillons, envoyer) ;
-- **Google Drive** (créer et modifier le fichier « Mes acheteurs ») ;
+- **Google Drive** (créer et remplir « Mon fichier immobilier ») ;
 - **Google Agenda** (seulement s'il veut que tu proposes des créneaux de visite).
 
 S'il en manque un, explique-lui comment le brancher : dans l'app Claude, **Paramètres → Connecteurs → Google**, puis **Connecter**, avec le compte Google qui reçoit les demandes des portails. Attends qu'il te dise que c'est fait, puis vérifie de nouveau.
@@ -58,17 +58,17 @@ Pose-les une par une, dans cet ordre, **en sautant celles dont la réponse est d
 9. **Signature.** « Collez ici la signature que vous mettez en bas de vos mails. »
 10. **Brouillon ou envoi.** « Je prépare les réponses en brouillon pour que vous les relisiez, ou je les envoie directement ? » (brouillon la première semaine, puis envoi direct quand il est rassuré)
 11. **Heures de travail.** « Entre quelle heure et quelle heure je m'en occupe ? » (de 8h à 20h, du lundi au samedi). En dehors, la tâche ne fait rien.
-12. **Fichier des acheteurs.** « Je crée un fichier "Mes acheteurs" dans votre Google Drive et j'y ajoute chaque acheteur : date, nom, téléphone, mail, portail, bien, budget. D'accord ? » (oui) S'il a déjà un fichier, demande le lien et utilise-le.
+12. **Fichier des acheteurs.** Regarde d'abord dans son profil (« Mes fichiers ») s'il a un Google Sheet « Mon fichier immobilier ». Sinon : « Je crée un fichier "Mon fichier immobilier" dans votre Google Drive, avec un onglet "Acheteurs" où j'ajoute chaque acheteur. Vos autres outils Claude s'en serviront aussi. D'accord ? » (oui) S'il a déjà un fichier d'acheteurs, demande le lien : tu pourras en reprendre les lignes dans l'onglet.
 
 Après la dernière question, fais-lui un récapitulatif en liste courte et demande : « C'est bon pour vous ? » Corrige ce qu'il veut.
 
-## Étape 4 : créer le fichier « Mes acheteurs »
+## Étape 4 : préparer le fichier « Mon fichier immobilier »
 
-S'il a dit oui à la question 12 et n'a pas de fichier : crée dans son Google Drive une feuille de calcul Google Sheets « Mes acheteurs » avec ces colonnes :
+S'il a dit oui à la question 12 : ouvre le Google Sheet « Mon fichier immobilier » s'il existe, sinon crée-le à la racine de son Drive. Ajoute l'onglet `Acheteurs` s'il manque, avec ces colonnes :
 
-`Date | Prénom et nom | Téléphone | Mail | Portail | Bien (référence ou adresse) | Budget | Financement | Message de l'acheteur | Réponse (brouillon / envoyée / à faire sur le portail)`
+`Date | Prénom et nom | Téléphone | Mail | Portail | Bien | Budget | Financement | Critères | Message | Réponse`
 
-Note son lien. Si tu ne peux pas créer de feuille de calcul, dis-le-lui et demande-lui d'en créer une vide nommée « Mes acheteurs », puis de te coller son lien.
+Note son lien. Si tu ne peux pas créer de feuille de calcul, dis-le-lui et demande-lui d'en créer une vide nommée « Mon fichier immobilier », puis de te coller son lien. Si le lien n'est pas encore dans son profil, propose à la fin de l'y ajouter.
 
 ## Étape 5 : créer son skill
 
@@ -77,6 +77,7 @@ Note son lien. Si tu ne peux pas créer de feuille de calcul, dis-le-lui et dema
    - `{{EMAIL}}` : son adresse Gmail ;
    - `{{PORTAILS_DETAIL}}` : une ligne par portail, avec l'adresse d'expédition, l'objet habituel, et si le mail donne l'adresse de l'acheteur ou non ;
    - `{{QUESTIONS}}` : une question par ligne, en liste ;
+   - `{{LIEN_FICHIER}}` : le lien de « Mon fichier immobilier » ;
    - le bloc `SI_BROUILLON` se garde seulement s'il a choisi le mode brouillon.
 
    Pour chaque bloc entre `<!-- SI_... -->` et `<!-- FIN_SI -->` : s'il a dit oui, garde le contenu et retire seulement les deux balises ; s'il a dit non, retire tout le bloc. Vérifie qu'il ne reste aucun `{{` ni `<!--` dans le fichier, et que la ligne `description` fait moins de 200 caractères.
@@ -117,5 +118,5 @@ Termine par un message court :
 ## Règles
 
 - N'écris qu'aux acheteurs qui ont fait une demande sur un portail. Jamais à quelqu'un d'autre.
-- Ne recopie les données des acheteurs que dans son fichier « Mes acheteurs ».
+- Ne recopie les données des acheteurs que dans l’onglet « Acheteurs » de « Mon fichier immobilier ».
 - Si une étape échoue (connecteur, envoi, planification), explique simplement ce qui bloque et ce qu'il doit faire. Ne contourne jamais une demande d'autorisation.
