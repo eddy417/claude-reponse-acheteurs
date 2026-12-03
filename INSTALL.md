@@ -91,7 +91,7 @@ Note son lien. Si tu ne peux pas créer de feuille de calcul, dis-le-lui et dema
 
 Lance son skill maintenant, mais **en brouillon seulement**, et seulement sur les demandes des dernières 48 heures, même s'il a choisi l'envoi direct. Montre-lui le résultat : les brouillons créés, les lignes ajoutées au fichier, les demandes à traiter sur le portail.
 
-Demande-lui d'ouvrir un brouillon dans Gmail et de dire si le ton, les questions et la signature lui conviennent. Corrige le skill si besoin, refais l'archive et donne-lui la nouvelle version à importer (elle remplace l'ancienne).
+Demande-lui d'ouvrir un brouillon dans Gmail et de dire si le ton, les questions et la signature lui conviennent. Corrige le skill si besoin : enregistre la mise à jour directement si ton outil le permet (bouton « Enregistrer » ou « Mettre à jour le skill ») ; sinon refais l'archive et donne-lui la nouvelle version à importer (elle remplace l'ancienne). Demande-lui ensuite de vérifier dans **Personnaliser → Skills** que la nouvelle version est bien là.
 
 S'il a choisi l'envoi direct : au premier envoi, Claude lui demandera l'autorisation. Dis-lui de choisir **« Toujours autoriser »**, sinon la tâche restera bloquée en attente de son accord.
 
@@ -111,7 +111,7 @@ Préviens-le : chaque passage consomme un peu de son forfait Claude. S'il attein
 Termine par un message court :
 - toutes les heures, de [heure] à [heure], les nouvelles demandes reçoivent une réponse [en brouillon / envoyée] ;
 - les demandes sans adresse mail (Leboncoin par exemple) lui sont signalées par mail : il répond sur le portail ;
-- pour passer du brouillon à l'envoi direct, ou changer le mail type : « passe mes réponses acheteurs en envoi direct », « change mon mail type » ;
+- pour modifier (passer en envoi direct, changer le mail type) : **Personnaliser → Skills**, menu **⋯** à côté de « reponse-acheteurs », puis **Modifier avec Claude**, et dire ce qu'il faut changer (« passe en envoi direct », « change mon mail type »). On peut aussi le demander dans une conversation : Claude propose la mise à jour avec un bouton à cliquer ;
 - pour l'arrêter : **Cowork → Planifiés**, puis mettre la tâche en pause ou la supprimer.
 
 ## Règles

@@ -39,7 +39,7 @@ Installe la Réponse aux acheteurs depuis https://github.com/eddy417/claude-repo
 - **Votre ordinateur peut rester éteint** : la tâche tourne sur les serveurs de Claude, à condition qu'aucun dossier de l'ordinateur n'y soit attaché.
 - **Claude n'écrit qu'aux acheteurs** qui ont fait une demande, et à vous. Il ne supprime rien.
 - **Chaque passage consomme un peu de votre forfait Claude.** Si vous atteignez souvent vos limites, passez à un passage toutes les 2 heures.
-- **Pour modifier** : écrivez à Claude « change mon mail type », « passe mes réponses en envoi direct », « ajoute Bien'ici ».
+- **Pour modifier** : dans l'app Claude, **Personnaliser → Skills**, menu **⋯** à côté de « reponse-acheteurs », puis **Modifier avec Claude**. Dites ce qu'il faut changer (« change mon mail type », « passe en envoi direct », « ajoute Bien'ici ») : c'est enregistré tout de suite. Vous pouvez aussi le demander dans une conversation ; Claude propose la mise à jour avec un bouton à cliquer.
 - **Pour l'arrêter** : **Cowork → Planifiés**, puis mettez la tâche en pause ou supprimez-la.
 
 ---
