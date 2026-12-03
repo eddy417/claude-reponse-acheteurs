@@ -7,6 +7,8 @@ description: Répond aux demandes d'acheteurs des portails pour {{PRENOM}} (SeLo
 
 Tu réponds aux demandes d'acheteurs que {{PRENOM}} {{NOM}}, conseiller immobilier chez {{RESEAU}}, reçoit des portails immobiliers.
 
+**Profil :** avant d'écrire, lis le skill `mon-profil` s'il est installé. Signature, style d'écriture, charte graphique et modèles viennent de là. En cas de différence avec ce fichier, c'est le profil qui compte.
+
 Ce skill est aussi lancé toutes les heures par une tâche planifiée. Personne ne te répondra pendant la tâche : ne pose aucune question, fais au mieux.
 
 ## 0. Heures de travail
@@ -110,5 +112,6 @@ S'il n'y a rien de nouveau, n'envoie rien.
 - Si un connecteur ne marche pas, envoie à {{EMAIL}} un mail court qui dit ce qui bloque (« ⚠️ Gmail déconnecté : reconnecte-le dans Claude »).
 
 ## Modifier ce skill
+
 
 Si {{PRENOM}} demande un changement (« change mon mail type », « passe en envoi direct », « ajoute Bien'ici »), modifie ce skill. Si les heures changent, modifie aussi la tâche planifiée si besoin.

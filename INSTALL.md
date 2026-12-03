@@ -16,6 +16,13 @@ Les fichiers à lire dans ce dépôt (adresse brute) :
 
 ---
 
+## Étape 0 : lire son profil
+
+Regarde si le skill `mon-profil` est dans ses skills.
+
+- **S'il existe**, lis-le en entier, avec ses fichiers (logo, charte, dossier `modeles/`). Pendant les questions, **ne pose pas celles dont la réponse est dans le profil** (identité, mail, signature, style, charte, logo, portails, courtier, horaires, modèles). Dis seulement en une ligne ce que tu reprends : « J'ai repris dans votre profil votre signature, votre style et votre courtier. » Si une réponse donnée pendant l'installation servira à d'autres outils (nouveau modèle, nouveau courtier), propose à la fin de l'ajouter à son profil.
+- **S'il n'existe pas**, conseille-lui de l'installer d'abord, en une phrase : « Je vous conseille d'installer d'abord votre profil (10 minutes) : ensuite, plus aucun outil ne vous reposera ces questions. Il suffit d'écrire : Installe Mon profil conseiller depuis https://github.com/eddy417/claude-mon-profil . » S'il préfère continuer sans, pose toutes les questions.
+
 ## Étape 1 : vérifier les connexions
 
 Dis-lui en une phrase ce qui va se passer : « Je vais vous poser une douzaine de questions, puis je crée votre assistant de réponse et je le teste sur vos dernières demandes. Ça prend 10 minutes. »
@@ -38,7 +45,7 @@ Montre-lui un résumé court : « J'ai trouvé 14 demandes : 9 SeLoger, 5 Lebonc
 
 ## Étape 3 : les questions
 
-Pose-les une par une, dans cet ordre. Entre parenthèses, la réponse conseillée à proposer.
+Pose-les une par une, dans cet ordre, **en sautant celles dont la réponse est dans son profil**. Entre parenthèses, la réponse conseillée à proposer.
 
 1. **Identité.** « Quel est votre prénom et nom, et votre réseau ou agence ? »
 2. **Portails.** « Je surveille bien ces portails : [ceux trouvés à l'étape 2] ? Il en manque ? »

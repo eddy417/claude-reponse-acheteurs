@@ -13,6 +13,8 @@ Au début, les réponses sont mises **en brouillon** : vous les relisez et vous 
 
 Un exemple est dans [modele/exemple-reponse.md](modele/exemple-reponse.md).
 
+> 👤 **Installez d'abord [Mon profil conseiller](https://github.com/eddy417/claude-mon-profil)** : votre identité, votre style et votre charte. Ensuite, cet outil ne vous pose que les questions qui lui sont propres.
+
 ## Ce qu'il vous faut
 
 - Un abonnement **Claude Pro** (ou plus).
